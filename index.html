@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/SignUp Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="main display">
+        <section class="navBar display">
+            <div class="myIcon display">
+                <img src="Images/myIcon.png" alt="" class="me">
+            </div>
+            <section class="socialLinks display">
+                <a href="https://github.com/anup12043112" class="display">
+                    <img src="Images/github.png" alt="" class="github">
+                </a>
+                <a href="https://www.instagram.com/_mr.__stark?igsh=ZnFpcHYza2tlaHg3" class="display" target="_blank">
+                    <img src="Images/ig.png" alt="" class="github">
+                </a>
+                <a href="https://t.me/anup_3112" class="display">
+                    <img src="Images/tele.png" alt="" class="github">
+                </a>
+                <a href="https://www.facebook.com/share/16otXBxiJq/" class="display">
+                    <img src="Images/fb.png" alt="" class="github">
+                </a>
+            </section>
+        </section>
+    
+        <section class="page display">
+
+            <!-- LOGIN PAGE SECTION  -->
+            <section class="bothpage display" id="loginPage">
+                <section class="headerBox1 display">
+                    <h2>LOGIN HERE</h2>
+                </section>
+                <section class="formBody display">
+                    <section class="box1 display box">
+                        <div class="label display">
+                            <p>Username:</p>
+                        </div>
+                        <div class="input display">
+                            <input type="text" name="" id="field1L" placeholder="  Enter your username" required>
+                        </div>
+                    </section>
+                    <section class="box2 display box">
+                        <div class="label display">
+                            <p>Password:</p>
+                        </div>
+                        <div class="input display">
+                            <input type="text" name="" id="field2L" placeholder="  Enter your password" required>
+                        </div>
+                    </section>
+                    <section class="box3 display boxtoSignup">
+                        <button onclick="submitL()" class="submit subL">Submit</button>
+                        <button onclick="changetosignup()" class="new">New user ? SignUp here</button>
+                        <button onclick="fogtPass()" class="pss">Forgot password</button>
+                    </section>
+                </section>
+            </section>
+
+            <!-- SIGNUP PAGE SECTION  -->
+            <section class="bothpage" id="signupPage">
+                <section class="headerBox2 display">
+                    <h2>SIGNUP HERE</h2>
+                </section>
+                <section class="formBody2 display">
+                    <section class="box4 display boxS">
+                        <div class="label display">
+                            <p>Username:</p>
+                        </div>
+                        <div class="input display">
+                            <input type="text" name="" id="field1S" placeholder="  Enter your username" required>
+                        </div>
+                    </section>
+                    <section class="box5 display boxS">
+                        <div class="label display">
+                            <p>Password:</p>
+                        </div>
+                        <div class="input display">
+                            <input type="text" name="" id="field2S" placeholder="  Enter your password" required>
+                        </div>
+                    </section>
+                    
+                    <section class="box6 display boxS">
+                        <div class="label display">
+                            <p>Confirm Password:</p>
+                        </div>
+                        <div class="input display">
+                            <input type="text" name="" id="field3S" placeholder="  Confirm your password" required>
+                        </div>
+                    </section>
+                    
+                    <section class="box7 display boxtoLogin">
+                        <button onclick="submitS()" class="submit subS">Submit</button>
+                        <p class="old">Already have an account ?</p>
+                        <button onclick="changetologin()" class="log">Login here</button>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
